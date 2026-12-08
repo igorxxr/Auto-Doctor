@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Auto Doctor Manchester | Car Diagnostics &amp; Repairs in Wythenshawe, M22</title>
+<meta name="description" content="Auto Doctor Manchester – rated 5.0 from 160 Google reviews. Precision fault finding, servicing, brakes, clutches and auto electrics on Longley Lane, Wythenshawe M22 4SY. WhatsApp 07446 906192.">
+<meta name="theme-color" content="#F8F9FA">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Auto Doctor Manchester – Diagnostics &amp; Honest Repairs, Wythenshawe">
+<meta property="og:description" content="5.0★ from 160 Google reviews. WhatsApp your reg and symptom to 07446 906192 for a clear upfront estimate. 124 Longley Ln, M22 4SY.">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Auto Doctor Manchester">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F172A'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23DC2626'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Auto Doctor Manchester",
+  "telephone": "+447446906192",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "124 Longley Ln",
+    "addressLocality": "Wythenshawe, Manchester",
+    "postalCode": "M22 4SY",
+    "addressCountry": "GB"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "16:00"}
+  ],
+  "areaServed": ["Wythenshawe","Northenden","Baguley","Timperley","Sale","Altrincham","Manchester Airport"]
+}
+</script>
+<style>
+:root{
+  --bg:#F8F9FA; --card:#FFFFFF; --line:#E2E8F0; --line-strong:#CBD5E1;
+  --ink:#0F172A; --muted:#475569; --soft:#F1F5F9;
+  --red:#DC2626; --red-dark:#B91C1C; --red-tint:#FEF2F2;
+  --green:#15803D; --green-tint:#F0FDF4;
+  --sans:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  --r:10px; --wrap:1240px; --nav-h:68px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+/* Icon guardrail: no SVG may ever exceed 24px */
+svg{display:inline-block;flex:none;max-width:24px;max-height:24px;vertical-align:middle}
+svg.i18{max-width:18px;max-height:18px}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:4px}
+section[id]{scroll-margin-top:calc(var(--nav-h) + 12px)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 14px;border-radius:8px;z-index:100;text-decoration:none}
+.skip:focus{top:12px}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:8px;border:1px solid transparent;font-weight:700;font-size:15px;text-decoration:none;cursor:pointer;transition:background .15s,border-color .15s,transform .15s,box-shadow .15s;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-dark)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:#1E293B}
+.btn-line{background:var(--card);color:var(--ink);border-color:var(--line-strong)}
+.btn-line:hover{border-color:var(--ink)}
+.label{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.label-red{color:var(--red)}
+
+/* ---------- Nav ---------- */
+.nav{position:sticky;top:0;z-index:50;background:rgba(248,249,250,.88);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{height:var(--nav-h);display:flex;align-items:center;gap:20px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;font-weight:800;letter-spacing:.02em;font-size:17px;white-space:nowrap}
+.pulse{position:relative;width:9px;height:9px;border-radius:50%;background:var(--red);flex:none}
+.pulse::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid var(--red);opacity:0;animation:pulse 2s ease-out infinite}
+@keyframes pulse{0%{transform:scale(.5);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+.brand .pulse{margin:0 4px}
+.brand .tag{font-family:var(--mono);font-size:11px;font-weight:600;color:var(--muted);border:1px solid var(--line-strong);border-radius:4px;padding:1px 5px;letter-spacing:.04em}
+.status{display:inline-flex;align-items:center;gap:8px;height:30px;padding:0 11px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-family:var(--mono);font-size:12px;font-weight:500;color:var(--muted);white-space:nowrap}
+.status .dot{width:7px;height:7px;border-radius:50%;background:#94A3B8}
+.status.is-open{color:var(--green);border-color:#BBF7D0;background:var(--green-tint)}
+.status.is-open .dot{background:#16A34A;box-shadow:0 0 0 3px rgba(22,163,74,.18)}
+.status.is-closed{color:var(--red-dark);border-color:#FECACA;background:var(--red-tint)}
+.status.is-closed .dot{background:var(--red)}
+.nav-links{display:flex;gap:26px;margin-left:auto}
+.nav-links a{text-decoration:none;font-size:14px;font-weight:600;color:var(--muted)}
+.nav-links a:hover{color:var(--ink)}
+.nav-call{margin-left:8px;min-height:40px;padding:0 16px;font-size:14px;font-family:var(--mono);font-weight:600}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;border-bottom:1px solid var(--line);
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:48px 48px;background-position:-1px -1px}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 30%,rgba(248,249,250,.78) 70%,rgba(248,249,250,.55));pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:center;padding-top:72px;padding-bottom:80px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 8px;background:var(--card);border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:600;text-decoration:none}
+.pill .score{display:inline-flex;align-items:center;gap:4px;background:var(--ink);color:#fff;font-family:var(--mono);font-size:12px;border-radius:999px;padding:2px 8px}
+.pill .score svg{color:#FBBF24}
+.hero h1{margin-top:22px;font-size:clamp(2.3rem,5.2vw,4.4rem);line-height:1.02;letter-spacing:-.035em;font-weight:800}
+.hero h1 .red{color:var(--red)}
+.hero h1 .sub{display:block;color:var(--muted);font-weight:700}
+.hero .lede{margin-top:22px;max-width:560px;font-size:18px;color:var(--muted)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:30px;font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+.hero .meta span{display:inline-flex;align-items:center;gap:7px}
+.hero .meta svg{color:var(--red)}
+
+/* Symptom checker */
+.checker{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 1px 0 rgba(15,23,42,.03),0 24px 48px -24px rgba(15,23,42,.18);overflow:hidden}
+.checker-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;border-bottom:1px solid var(--line);background:#FCFCFD}
+.checker-head .left{display:flex;align-items:center;gap:10px}
+.checker-body{padding:20px}
+.checker h2{font-size:21px;letter-spacing:-.02em;font-weight:800}
+.checker .hint{margin-top:4px;font-size:14px;color:var(--muted)}
+.step{margin-top:18px}
+.step-label{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;margin-bottom:10px}
+.step-label .n{font-family:var(--mono);font-size:11px;color:#fff;background:var(--ink);border-radius:4px;padding:1px 6px}
+.step-label .opt{font-weight:500;color:var(--muted)}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chip{display:flex;align-items:center;gap:9px;min-height:46px;padding:9px 12px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:8px;font-size:13.5px;font-weight:600;line-height:1.25;cursor:pointer;transition:border-color .15s,background .15s}
+.chip:hover{border-color:var(--line-strong);background:var(--soft)}
+.chip .box{width:18px;height:18px;flex:none;display:grid;place-items:center;border:1.5px solid var(--line-strong);border-radius:4px;color:#fff;transition:background .15s,border-color .15s}
+.chip .box svg{opacity:0}
+.chip[aria-pressed="true"]{border-color:var(--red);background:var(--red-tint)}
+.chip[aria-pressed="true"] .box{background:var(--red);border-color:var(--red)}
+.chip[aria-pressed="true"] .box svg{opacity:1}
+.field{width:100%;height:48px;padding:0 14px;border:1px solid var(--line-strong);border-radius:8px;background:var(--card);font-size:15px}
+.field::placeholder{color:#64748B}
+.field:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(15,23,42,.08)}
+.preview{margin-top:16px;border:1px dashed var(--line-strong);border-radius:8px;background:var(--bg);padding:12px 14px}
+.preview pre{margin:6px 0 0;font-family:var(--mono);font-size:12px;line-height:1.55;color:var(--ink);white-space:pre-wrap;word-break:break-word}
+.checker .send{width:100%;margin-top:16px}
+.fine{margin-top:10px;font-size:12.5px;color:var(--muted);text-align:center}
+
+/* ---------- Stats strip ---------- */
+.stats{background:var(--card);border-bottom:1px solid var(--line)}
+.stats ul{display:grid;grid-template-columns:repeat(4,1fr)}
+.stats li{padding:28px 24px;border-left:1px solid var(--line)}
+.stats li:first-child{border-left:0;padding-left:0}
+.stats .v{font-family:var(--mono);font-size:clamp(1.5rem,2.6vw,2.1rem);font-weight:600;letter-spacing:-.02em;line-height:1.1}
+.stats .v small{font-size:.55em;color:var(--muted);font-weight:500}
+.stats .k{margin-top:6px;font-size:14px;color:var(--muted);font-weight:500}
+
+/* ---------- Section heads ---------- */
+.section{padding:96px 0}
+.head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:end;margin-bottom:44px}
+.head h2{margin-top:10px;font-size:clamp(1.9rem,3.6vw,3rem);line-height:1.05;letter-spacing:-.03em;font-weight:800}
+.head p{color:var(--muted);font-size:17px;max-width:560px;justify-self:end}
+
+/* ---------- Bento ---------- */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:minmax(0,auto);gap:16px}
+.tile{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;transition:border-color .2s,box-shadow .2s}
+.tile:hover{border-color:var(--line-strong);box-shadow:0 18px 40px -28px rgba(15,23,42,.3)}
+.tile .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.ico{display:grid;place-items:center;width:42px;height:42px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.tile h3{font-size:20px;letter-spacing:-.02em;font-weight:800;line-height:1.2}
+.tile p{margin-top:8px;color:var(--muted);font-size:15px}
+.tile .ask{margin-top:auto;padding-top:20px;display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:var(--red);text-decoration:none;align-self:flex-start}
+.tile .ask:hover{text-decoration:underline;text-underline-offset:3px}
+.t-diag{grid-column:span 7;grid-row:span 2;padding:32px}
+.t-diag .ico{background:var(--red);border-color:var(--red);color:#fff}
+.t-diag h3{font-size:clamp(1.6rem,2.6vw,2.2rem);line-height:1.1}
+.t-diag p{font-size:16px;max-width:520px}
+.t-a{grid-column:span 5}
+.t-b{grid-column:span 5}
+.t-c,.t-d,.t-e{grid-column:span 4}
+.ticks{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin-top:20px}
+.ticks li{display:flex;gap:8px;align-items:flex-start;font-size:14px;font-weight:600}
+.ticks svg{color:var(--red);margin-top:2px}
+.readout{margin-top:24px;border:1px solid var(--line);border-radius:8px;background:var(--bg);overflow:hidden;position:relative}
+.readout-head{display:flex;justify-content:space-between;align-items:center;padding:8px 14px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.readout-head .live{display:inline-flex;align-items:center;gap:6px;color:var(--red)}
+.readout ol{margin:0;padding:10px 14px;list-style:none;font-family:var(--mono);font-size:12.5px;line-height:1.95}
+.readout li{display:grid;grid-template-columns:64px 1fr auto;gap:10px}
+.readout .code{color:var(--red);font-weight:600}
+.readout .ok{color:var(--green);font-weight:600}
+.readout .dim{color:var(--muted)}
+.scan{position:absolute;left:0;right:0;top:34px;height:2px;background:linear-gradient(90deg,transparent,rgba(220,38,38,.55),transparent);animation:scan 3.2s ease-in-out infinite}
+@keyframes scan{0%{transform:translateY(0)}50%{transform:translateY(110px)}100%{transform:translateY(0)}}
+
+/* ---------- Process ---------- */
+.process{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.process .wrap{padding-top:72px;padding-bottom:72px}
+.process .ptitle{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:36px}
+.process h2{font-size:clamp(1.7rem,3vw,2.5rem);letter-spacing:-.03em;font-weight:800;line-height:1.1}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:var(--r)}
+.steps li{position:relative;padding:30px 28px 32px;border-left:1px solid var(--line)}
+.steps li:first-child{border-left:0}
+.steps .num{font-family:var(--mono);font-size:44px;font-weight:600;line-height:1;color:var(--red);letter-spacing:-.04em}
+.steps .arrow{position:absolute;top:34px;right:24px;color:var(--line-strong)}
+.steps h3{margin-top:22px;font-size:19px;font-weight:800;letter-spacing:-.015em}
+.steps p{margin-top:8px;color:var(--muted);font-size:15px}
+
+/* ---------- Location ---------- */
+.loc{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.addr{margin-top:12px;font-size:22px;font-weight:800;letter-spacing:-.02em;line-height:1.25}
+.addr .pc{font-family:var(--mono);font-weight:600;color:var(--red)}
+.loc .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.hours{width:100%;margin-top:28px;border-collapse:collapse;font-size:15px}
+.hours caption{text-align:left;padding-bottom:10px}
+.hours th,.hours td{padding:12px 0;border-top:1px solid var(--line);text-align:left}
+.hours th{font-weight:600}
+.hours td{font-family:var(--mono);text-align:right;font-size:14px}
+.hours tr.today th,.hours tr.today td{color:var(--red);font-weight:700}
+.hours tr.today th::after{content:"TODAY";margin-left:10px;font-family:var(--mono);font-size:10px;letter-spacing:.08em;color:#fff;background:var(--red);border-radius:3px;padding:2px 5px;vertical-align:2px}
+.hours .closed{color:var(--muted)}
+.coverage{display:flex;flex-direction:column}
+.schematic{position:relative;margin-top:18px;height:300px;border:1px solid var(--line);border-radius:8px;overflow:hidden;
+  background-color:var(--bg);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:32px 32px}
+.ring{position:absolute;left:56%;top:50%;border:1px dashed #F1A3A3;border-radius:50%;transform:translate(-50%,-50%)}
+.ring.r1{width:120px;height:120px}.ring.r2{width:250px;height:250px}.ring.r3{width:400px;height:400px;border-color:#E2C2C2}
+.hub{position:absolute;left:56%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:6px}
+.hub .pin{width:16px;height:16px;border-radius:50%;background:var(--red);box-shadow:0 0 0 6px rgba(220,38,38,.16)}
+.hub .tagline{font-family:var(--mono);font-size:11px;font-weight:600;background:var(--ink);color:#fff;border-radius:4px;padding:2px 7px;white-space:nowrap}
+.place{position:absolute;font-family:var(--mono);font-size:11px;font-weight:500;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px;padding:2px 7px;white-space:nowrap;transform:translate(-50%,-50%)}
+.compass{position:absolute;right:12px;top:10px;font-family:var(--mono);font-size:11px;color:var(--muted)}
+.areas{display:grid;grid-template-columns:repeat(2,1fr);gap:0 24px;margin-top:20px}
+.areas li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-weight:600;font-size:15px}
+.areas .mono{font-size:12.5px;color:var(--muted);font-weight:500}
+
+/* ---------- FAQ ---------- */
+.faq-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:48px}
+.faq-grid h2{margin-top:10px;font-size:clamp(1.9rem,3.4vw,2.8rem);line-height:1.05;letter-spacing:-.03em;font-weight:800}
+.faq-grid .aside p{margin-top:14px;color:var(--muted)}
+.faq{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 2px;cursor:pointer;font-weight:700;font-size:17px;letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .q{display:flex;gap:14px;align-items:baseline}
+.faq summary .q .mono{font-size:12px;color:var(--red);font-weight:600}
+.faq summary svg{color:var(--muted);transition:transform .2s}
+.faq details[open] summary svg{transform:rotate(180deg)}
+.faq .a{padding:0 2px 22px 40px;color:var(--muted);max-width:680px}
+
+/* ---------- Footer ---------- */
+footer{background:var(--card);border-top:1px solid var(--line)}
+.foot{display:grid;grid-template-columns:minmax(0,4fr) repeat(3,minmax(0,2.5fr));gap:32px;padding-top:56px;padding-bottom:40px}
+.foot h3{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:12px}
+.foot p,.foot li{font-size:15px;color:var(--muted)}
+.foot li+li{margin-top:6px}
+.foot a{text-decoration:none;color:var(--ink);font-weight:600}
+.foot a:hover{color:var(--red)}
+.foot .ig{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px dashed var(--line-strong);border-radius:8px;font-size:14px}
+.foot .ig-note{display:block;margin-top:8px;font-size:12.5px}
+.legal{border-top:1px solid var(--line);padding:18px 0;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.legal .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+
+/* ---------- Mobile bar ---------- */
+.mbar{display:none}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1100px){
+  .nav-links{gap:18px}
+  .hero .wrap{gap:36px}
+}
+@media (max-width:980px){
+  .nav-links{display:none}
+  .nav-call{margin-left:auto}
+  .hero .wrap{grid-template-columns:1fr;padding-top:48px;padding-bottom:56px}
+  .hero::before{background:linear-gradient(180deg,var(--bg) 40%,rgba(248,249,250,.85))}
+  .head{grid-template-columns:1fr;gap:14px}
+  .head p{justify-self:start}
+  .bento{grid-template-columns:repeat(6,1fr)}
+  .t-diag{grid-column:span 6;grid-row:auto}
+  .t-a,.t-b,.t-c,.t-d{grid-column:span 3}
+  .t-e{grid-column:span 6}
+  .loc{grid-template-columns:1fr}
+  .faq-grid{grid-template-columns:1fr;gap:24px}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media (max-width:767px){
+  :root{--nav-h:60px}
+  body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+  .wrap{padding:0 16px}
+  .brand{font-size:15px;gap:7px}
+  .brand .tag{display:none}
+  .status{height:28px;padding:0 9px;font-size:11px}
+  .status .long{display:none}
+  .nav-call{min-height:38px;width:38px;padding:0;font-size:0;gap:0}
+  .hero .wrap{padding-top:36px;padding-bottom:44px;gap:32px}
+  .hero .lede{font-size:16.5px}
+  .hero .ctas .btn{flex:1 1 100%}
+  .checker-body{padding:16px}
+  .chips{gap:6px}
+  .chip{font-size:13px;padding:8px 10px;gap:8px}
+  .stats ul{grid-template-columns:1fr 1fr}
+  .stats li{padding:20px 16px;border-left:1px solid var(--line)}
+  .stats li:nth-child(odd){border-left:0;padding-left:0}
+  .stats li:nth-child(n+3){border-top:1px solid var(--line)}
+  .section{padding:64px 0}
+  .bento{grid-template-columns:1fr;gap:12px}
+  .t-diag,.t-a,.t-b,.t-c,.t-d,.t-e{grid-column:1/-1}
+  .tile,.t-diag{padding:22px}
+  .ticks{grid-template-columns:1fr}
+  .readout ol{padding:10px 12px}
+  .readout li{grid-template-columns:48px 1fr auto;gap:8px;font-size:11px}
+  .checker-head .wa-tag{display:none}
+  .process .wrap{padding-top:56px;padding-bottom:56px}
+  .steps{grid-template-columns:1fr}
+  .steps li{border-left:0;border-top:1px solid var(--line);padding:24px 20px}
+  .steps li:first-child{border-top:0}
+  .steps .arrow{transform:rotate(90deg);top:28px;right:20px}
+  .panel{padding:20px}
+  .schematic{height:250px}
+  .ring.r3{width:330px;height:330px}
+  .areas{grid-template-columns:1fr}
+  .faq summary{font-size:16px;padding:18px 0}
+  .faq .a{padding-left:0}
+  .foot{grid-template-columns:1fr;gap:28px;padding-top:44px}
+  .mbar{display:grid;grid-template-columns:1fr 1.4fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid var(--line)}
+  .mbar .btn{min-height:50px;padding:0 12px}
+}
+@media (max-width:360px){
+  .chips{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ================= NAV ================= -->
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Auto Doctor Manchester – back to top">
+      <span>AUTO DOCTOR</span><span class="pulse" aria-hidden="true"></span><span class="tag">M22</span>
+    </a>
+    <span class="status" id="status" role="status" aria-live="polite">
+      <span class="dot" aria-hidden="true"></span><span class="txt">Checking hours…</span>
+    </span>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#booking">How booking works</a>
+      <a href="#location">Location</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-ink nav-call" href="tel:+447446906192" aria-label="Call Auto Doctor on 07446 906192">
+      <svg class="i18" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      07446 906192
+    </a>
+  </div>
+</header>
+
+<main id="main">
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <a class="pill" href="https://www.google.com/maps/search/?api=1&amp;query=Auto+Doctor+Manchester+124+Longley+Ln+M22+4SY" target="_blank" rel="noopener">
+        <span class="score"><svg class="i18" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>5.0</span>
+        <span>5.0 ★ · 160 Google Reviews</span>
+      </a>
+      <h1>Precision fault finding.<br><span class="red">Honest repairs.</span><span class="sub">Wythenshawe &amp; South&nbsp;Manchester.</span></h1>
+      <p class="lede">Warning light on? Odd noise you can't place? We trace the real cause with proper diagnostic kit, explain it in plain English and give you a clear price before a spanner comes out. Independent garage on Longley Lane, M22.</p>
+      <div class="ctas">
+        <a class="btn btn-red js-wa" data-msg="Hi Auto Doctor, I'd like to book my car in. My reg is: " href="https://wa.me/447446906192" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          Message on WhatsApp
+        </a>
+        <a class="btn btn-line" href="tel:+447446906192">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call Now · <span class="mono">07446 906192</span>
+        </a>
+      </div>
+      <div class="meta">
+        <span><svg class="i18" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>124 LONGLEY LN · M22 4SY</span>
+        <span><svg class="i18" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>MON–FRI 08:00–18:00 · SAT 09:00–16:00</span>
+      </div>
+    </div>
+
+    <!-- Quick Symptom Checker -->
+    <aside class="checker" aria-labelledby="checker-title">
+      <div class="checker-head">
+        <span class="left"><span class="pulse" aria-hidden="true"></span><span class="label">Diag/01 · Symptom checker</span></span>
+        <span class="label wa-tag">WhatsApp</span>
+      </div>
+      <div class="checker-body">
+        <h2 id="checker-title">Quick Symptom Checker</h2>
+        <p class="hint">Tell us what the car's doing — we'll reply on WhatsApp with next steps.</p>
+
+        <div class="step" role="group" aria-labelledby="s1">
+          <div class="step-label" id="s1"><span class="n">1</span>What's the car doing? <span class="opt">(pick any)</span></div>
+          <div class="chips" id="chips">
+            <button type="button" class="chip" aria-pressed="false" data-symptom="Dashboard warning light"><span class="box"><svg class="i18" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>Dashboard Warning Light</button>
+            <button type="button" class="chip" aria-pressed="false" data-symptom="Brakes / grinding"><span class="box"><svg class="i18" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>Brakes / Grinding</button>
+            <button type="button" class="chip" aria-pressed="false" data-symptom="Strange noise"><span class="box"><svg class="i18" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>Strange Noise</button>
+            <button type="button" class="chip" aria-pressed="false" data-symptom="Won't start / battery"><span class="box"><svg class="i18" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>Won't Start / Battery</button>
+            <button type="button" class="chip" aria-pressed="false" data-symptom="Full service"><span class="box"><svg class="i18" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>Full Service</button>
+            <button type="button" class="chip" aria-pressed="false" data-symptom="Clutch / gearbox"><span class="box"><svg class="i18" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>Clutch / Gearbox</button>
+          </div>
+        </div>
+
+        <div class="step">
+          <label class="step-label" for="car"><span class="n">2</span>Car model or reg <span class="opt">(optional)</span></label>
+          <input class="field" id="car" type="text" maxlength="60" autocomplete="off" placeholder="e.g. 2017 Ford Focus · AB17 CDE">
+        </div>
+
+        <div class="preview" aria-live="polite">
+          <span class="label">Message preview</span>
+          <pre id="preview"></pre>
+        </div>
+
+        <a class="btn btn-red send" id="send" href="https://wa.me/447446906192" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          Send to Auto Doctor on WhatsApp
+        </a>
+        <p class="fine">Opens WhatsApp with this message ready — nothing is sent until you press send.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ================= STATS ================= -->
+<section class="stats" aria-label="Key numbers">
+  <div class="wrap">
+    <ul>
+      <li><div class="v">5.0 <small>/ 5.0</small></div><div class="k">Google rating</div></li>
+      <li><div class="v">160+</div><div class="k">Local reviews</div></li>
+      <li><div class="v">M22 4SY</div><div class="k">Longley Lane workshop</div></li>
+      <li><div class="v">Mon–Sat</div><div class="k">6 days a week</div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="label label-red">// Services</span>
+        <h2>Diagnose first.<br>Then fix it properly.</h2>
+      </div>
+      <p>Guesswork costs you money. Every job starts with finding the actual fault — then we explain the options and the price, and you decide.</p>
+    </div>
+
+    <div class="bento">
+      <!-- Featured: Diagnostics -->
+      <article class="tile t-diag">
+        <div class="top">
+          <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></span>
+          <span class="label label-red">SVC-01 · Core speciality</span>
+        </div>
+        <h3>Advanced Diagnostics &amp; Fault Finding</h3>
+        <p>Engine management light, limp mode, intermittent faults that other garages couldn't pin down. We read the codes, then go further — live data, sensor testing and a road test — so you only pay to fix what's actually wrong.</p>
+        <ul class="ticks">
+          <li><svg class="i18" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Engine &amp; warning lights</li>
+          <li><svg class="i18" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Live data &amp; sensor testing</li>
+          <li><svg class="i18" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Intermittent &amp; electrical faults</li>
+          <li><svg class="i18" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Plain-English report</li>
+        </ul>
+        <div class="readout" aria-hidden="true">
+          <div class="readout-head"><span>Example readout</span><span class="live"><span class="pulse"></span>Scanning</span></div>
+          <div class="scan"></div>
+          <ol>
+            <li><span class="dim">SCAN</span><span>ECU · ABS · SRS · TCM</span><span class="dim">4/4</span></li>
+            <li><span class="code">P0301</span><span>Misfire — cyl. 1</span><span class="code">FOUND</span></li>
+            <li><span class="code">P0171</span><span>Running lean — bank 1</span><span class="code">FOUND</span></li>
+            <li><span class="dim">TEST</span><span>Live data + road test</span><span class="ok">FIXED</span></li>
+          </ol>
+        </div>
+        <a class="ask js-wa" data-msg="Hi Auto Doctor, I need a diagnostic check. Symptom: " href="https://wa.me/447446906192" target="_blank" rel="noopener">Book a diagnostic check
+          <svg class="i18" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+
+      <article class="tile t-a">
+        <div class="top">
+          <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></span>
+          <span class="label">SVC-02</span>
+        </div>
+        <h3>Servicing &amp; Oil</h3>
+        <p>Interim and full services, oil and filter changes, fluids topped up and service light reset — the right oil spec for your engine.</p>
+        <a class="ask js-wa" data-msg="Hi Auto Doctor, I'd like a price for a service. Car: " href="https://wa.me/447446906192" target="_blank" rel="noopener">Get a service price
+          <svg class="i18" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+
+      <article class="tile t-b">
+        <div class="top">
+          <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg></span>
+          <span class="label">SVC-03</span>
+        </div>
+        <h3>Brakes &amp; Suspension</h3>
+        <p>Pads, discs and calipers, shocks, springs, drop links and bushes. Grinding, pulling or knocking over bumps traced to source.</p>
+        <a class="ask js-wa" data-msg="Hi Auto Doctor, I've got a brakes/suspension issue. Car: " href="https://wa.me/447446906192" target="_blank" rel="noopener">Ask about brakes
+          <svg class="i18" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+
+      <article class="tile t-c">
+        <div class="top">
+          <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+          <span class="label">SVC-04</span>
+        </div>
+        <h3>Clutches &amp; Mechanicals</h3>
+        <p>Slipping clutch, heavy pedal, crunching gears, plus timing belts, exhausts and general mechanical repairs.</p>
+        <a class="ask js-wa" data-msg="Hi Auto Doctor, I think I have a clutch/gearbox problem. Car: " href="https://wa.me/447446906192" target="_blank" rel="noopener">Ask about clutches
+          <svg class="i18" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+
+      <article class="tile t-d">
+        <div class="top">
+          <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+          <span class="label">SVC-05</span>
+        </div>
+        <h3>Batteries &amp; Auto Electrics</h3>
+        <p>Battery and charging tests, replacements, starter motors, alternators and the electrical gremlins in between.</p>
+        <a class="ask js-wa" data-msg="Hi Auto Doctor, my car won't start / has an electrical fault. Car: " href="https://wa.me/447446906192" target="_blank" rel="noopener">Ask about electrics
+          <svg class="i18" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+
+      <article class="tile t-e">
+        <div class="top">
+          <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><polyline points="9 14 11 16 15 12"/></svg></span>
+          <span class="label">SVC-06</span>
+        </div>
+        <h3>MOT Prep</h3>
+        <p>Pre-MOT inspection, advisories sorted and failure items repaired, so your car goes in ready to pass.</p>
+        <a class="ask js-wa" data-msg="Hi Auto Doctor, my MOT is coming up and I'd like a pre-MOT check. Car: " href="https://wa.me/447446906192" target="_blank" rel="noopener">Ask about MOT prep
+          <svg class="i18" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section class="process" id="booking">
+  <div class="wrap">
+    <div class="ptitle">
+      <div>
+        <span class="label label-red">// How booking works</span>
+        <h2>Three steps. No apps, no logins.</h2>
+      </div>
+      <a class="btn btn-ink js-wa" data-msg="Hi Auto Doctor, I'd like to book my car in. Reg: " href="https://wa.me/447446906192" target="_blank" rel="noopener">Start on WhatsApp
+        <svg class="i18" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </div>
+    <ol class="steps" style="list-style:none;margin:0;padding:0">
+      <li>
+        <span class="num">01</span>
+        <svg class="arrow" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        <h3>WhatsApp your reg &amp; symptom</h3>
+        <p>Send your registration and what the car's doing — a short video of the noise or a photo of the warning light helps.</p>
+      </li>
+      <li>
+        <span class="num">02</span>
+        <svg class="arrow" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        <h3>Clear upfront estimate</h3>
+        <p>We tell you what we think it is, what it'll take and roughly what it'll cost. No surprises when you collect.</p>
+      </li>
+      <li>
+        <span class="num">03</span>
+        <h3>Drop off on Longley Lane, M22</h3>
+        <p>Bring it to 124 Longley Ln at your booked time. We'll keep you updated on WhatsApp until it's ready.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= LOCATION ================= -->
+<section class="section" id="location">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="label label-red">// Location &amp; hours</span>
+        <h2>On Longley Lane,<br>serving South Manchester.</h2>
+      </div>
+      <p>Easy to reach from Wythenshawe, Northenden, Sale, Altrincham and around the airport — just off the main routes into M22.</p>
+    </div>
+
+    <div class="loc">
+      <div class="panel">
+        <span class="label">Workshop</span>
+        <p class="addr">124 Longley Ln, Wythenshawe,<br>Manchester <span class="pc">M22 4SY</span></p>
+        <div class="btns">
+          <a class="btn btn-red" href="https://www.google.com/maps/dir/?api=1&amp;destination=124%20Longley%20Ln%2C%20Wythenshawe%2C%20Manchester%20M22%204SY" target="_blank" rel="noopener">
+            <svg width="18" height="18" class="i18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+            Get directions
+          </a>
+          <a class="btn btn-line" href="tel:+447446906192">
+            <svg width="18" height="18" class="i18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span class="mono">07446 906192</span>
+          </a>
+        </div>
+        <table class="hours">
+          <caption><span class="label">Opening hours · UK time</span></caption>
+          <tbody>
+            <tr data-days="1"><th scope="row">Monday</th><td>08:00 – 18:00</td></tr>
+            <tr data-days="2"><th scope="row">Tuesday</th><td>08:00 – 18:00</td></tr>
+            <tr data-days="3"><th scope="row">Wednesday</th><td>08:00 – 18:00</td></tr>
+            <tr data-days="4"><th scope="row">Thursday</th><td>08:00 – 18:00</td></tr>
+            <tr data-days="5"><th scope="row">Friday</th><td>08:00 – 18:00</td></tr>
+            <tr data-days="6"><th scope="row">Saturday</th><td>09:00 – 16:00</td></tr>
+            <tr data-days="0"><th scope="row">Sunday</th><td class="closed">Closed</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel coverage">
+        <span class="label">South Manchester coverage</span>
+        <div class="schematic" aria-hidden="true">
+          <span class="compass">N ↑</span>
+          <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
+          <span class="place" style="left:73%;top:20%">Northenden</span>
+          <span class="place" style="left:22%;top:16%">Sale</span>
+          <span class="place" style="left:30%;top:38%">Baguley</span>
+          <span class="place" style="left:16%;top:58%">Timperley</span>
+          <span class="place" style="left:22%;top:84%">Altrincham</span>
+          <span class="place" style="left:70%;top:86%">Airport / Ringway</span>
+          <div class="hub"><span class="pin"></span><span class="tagline">WYTHENSHAWE · M22 4SY</span></div>
+        </div>
+        <ul class="areas">
+          <li>Wythenshawe <span class="mono">M22 / M23</span></li>
+          <li>Northenden <span class="mono">M22</span></li>
+          <li>Baguley <span class="mono">M23</span></li>
+          <li>Timperley <span class="mono">WA15</span></li>
+          <li>Sale <span class="mono">M33</span></li>
+          <li>Altrincham <span class="mono">WA14 / WA15</span></li>
+          <li>Manchester Airport / Ringway <span class="mono">M90</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section" id="faq" style="padding-top:0">
+  <div class="wrap faq-grid">
+    <div class="aside">
+      <span class="label label-red">// FAQ</span>
+      <h2>Quick answers.</h2>
+      <p>Anything else? Message us on WhatsApp — it's the fastest way to get a reply.</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary><span class="q"><span class="mono">01</span>Do I need Instagram to contact you?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <p class="a">No. Just WhatsApp or call <a href="tel:+447446906192">07446 906192</a> — no accounts or logins needed. Everything you need to book is on this page.</p>
+      </details>
+      <details>
+        <summary><span class="q"><span class="mono">02</span>My engine warning light is on. Is it safe to drive?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <p class="a">A steady amber light usually means get it checked soon; a flashing or red light means pull over safely and don't keep driving. Send us a photo of the dash on WhatsApp and we'll advise on the next step.</p>
+      </details>
+      <details>
+        <summary><span class="q"><span class="mono">03</span>Will I know the price before you start?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <p class="a">Yes. You get a clear estimate first, and if we find anything extra once the car's in, we'll contact you before doing any additional work.</p>
+      </details>
+      <details>
+        <summary><span class="q"><span class="mono">04</span>Do you do MOTs?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <p class="a">We carry out pre-MOT checks and repair advisories and failure items so your car is ready for its test. Message us and we'll talk you through arranging it.</p>
+      </details>
+      <details>
+        <summary><span class="q"><span class="mono">05</span>Which areas do you cover?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <p class="a">Drivers come to us from across South Manchester — Wythenshawe, Northenden, Baguley, Timperley, Sale, Altrincham and the Manchester Airport / Ringway area.</p>
+      </details>
+      <details>
+        <summary><span class="q"><span class="mono">06</span>When are you open?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <p class="a">Monday to Friday 08:00–18:00 and Saturday 09:00–16:00. Closed on Sundays — but you can still send a WhatsApp and we'll pick it up when we open.</p>
+      </details>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="#top"><span>AUTO DOCTOR</span><span class="pulse" aria-hidden="true"></span><span class="tag">M22</span></a>
+      <p style="margin-top:14px;max-width:320px">Independent garage in Wythenshawe. Precision fault finding and honest repairs for South Manchester drivers.</p>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul>
+        <li><a href="tel:+447446906192" class="mono">07446 906192</a></li>
+        <li><a class="js-wa" data-msg="Hi Auto Doctor, " href="https://wa.me/447446906192" target="_blank" rel="noopener">WhatsApp us</a></li>
+        <li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=124%20Longley%20Ln%2C%20Wythenshawe%2C%20Manchester%20M22%204SY" target="_blank" rel="noopener">124 Longley Ln, M22 4SY</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Hours</h3>
+      <ul class="mono" style="font-size:13.5px">
+        <li>Mon–Fri 08:00–18:00</li>
+        <li>Sat 09:00–16:00</li>
+        <li>Sun Closed</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Follow</h3>
+      <!-- PLACEHOLDER: replace href with the garage's Instagram profile URL, e.g. https://www.instagram.com/<handle>/ -->
+      <a class="ig" href="https://www.instagram.com/" target="_blank" rel="noopener" data-placeholder="instagram">
+        <svg class="i18" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        Instagram
+      </a>
+      <span class="ig-note">Workshop photos &amp; updates</span>
+    </div>
+  </div>
+  <div class="legal">
+    <div class="wrap">
+      <span>© <span id="yr">2026</span> Auto Doctor Manchester · 124 Longley Ln, Wythenshawe, Manchester M22 4SY</span>
+      <span>5.0 ★ · 160 Google reviews</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= MOBILE BAR ================= -->
+<div class="mbar" aria-label="Quick contact">
+  <a class="btn btn-line" href="tel:+447446906192">
+    <svg width="18" height="18" class="i18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Call
+  </a>
+  <a class="btn btn-red js-wa" data-msg="Hi Auto Doctor, I'd like to book my car in. My reg is: " href="https://wa.me/447446906192" target="_blank" rel="noopener">
+    <svg width="18" height="18" class="i18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    WhatsApp
+  </a>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var WA = "https://wa.me/447446906192";
+  function waLink(text) { return WA + "?text=" + encodeURIComponent(text); }
+
+  /* ---- Static WhatsApp links with pre-filled text ---- */
+  document.querySelectorAll(".js-wa[data-msg]").forEach(function (a) {
+    a.href = waLink(a.getAttribute("data-msg"));
+  });
+
+  /* ---- Live UK open/closed status (Europe/London, DST-safe) ---- */
+  // minutes from midnight; index = JS day (0 = Sunday)
+  var HOURS = [null, [480, 1080], [480, 1080], [480, 1080], [480, 1080], [480, 1080], [540, 960]];
+  var DAY_NAMES = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+  var DAY_INDEX = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+  var fmtParts = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Europe/London", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+  });
+
+  function londonNow(date) {
+    var p = {};
+    fmtParts.formatToParts(date || new Date()).forEach(function (x) { p[x.type] = x.value; });
+    var h = parseInt(p.hour, 10) % 24; // guards against "24" in older engines
+    return { day: DAY_INDEX[p.weekday], mins: h * 60 + parseInt(p.minute, 10) };
+  }
+  function hhmm(m) { return String(Math.floor(m / 60)).padStart(2, "0") + ":" + String(m % 60).padStart(2, "0"); }
+
+  function computeStatus(now) {
+    var today = HOURS[now.day];
+    if (today && now.mins >= today[0] && now.mins < today[1]) {
+      var left = today[1] - now.mins;
+      return { open: true, short: "Open", long: left <= 60 ? " · closes " + hhmm(today[1]) + " (soon)" : " · until " + hhmm(today[1]) };
+    }
+    if (today && now.mins < today[0]) {
+      return { open: false, short: "Closed", long: " · opens " + hhmm(today[0]) };
+    }
+    for (var i = 1; i <= 7; i++) {
+      var d = (now.day + i) % 7;
+      if (HOURS[d]) {
+        var when = i === 1 ? "tomorrow" : DAY_NAMES[d];
+        return { open: false, short: "Closed", long: " · opens " + when + " " + hhmm(HOURS[d][0]) };
+      }
+    }
+    return { open: false, short: "Closed", long: "" };
+  }
+
+  var badge = document.getElementById("status");
+  function render() {
+    var now, s;
+    try { now = londonNow(); s = computeStatus(now); }
+    catch (e) { badge.querySelector(".txt").textContent = "Mon–Sat"; return; }
+    badge.classList.toggle("is-open", s.open);
+    badge.classList.toggle("is-closed", !s.open);
+    badge.querySelector(".txt").innerHTML = s.short + '<span class="long">' + s.long + "</span>";
+    badge.setAttribute("aria-label", (s.open ? "Open now" : "Closed now") + s.long.replace(" · ", ", ") + " (UK time)");
+    document.querySelectorAll(".hours tr[data-days]").forEach(function (tr) {
+      tr.classList.toggle("today", Number(tr.getAttribute("data-days")) === now.day);
+    });
+  }
+  render();
+  setInterval(render, 30000);
+  // exposed for testing in the console: AutoDoctorStatus(new Date("2026-07-04T15:30:00Z"))
+  window.AutoDoctorStatus = function (d) { return computeStatus(londonNow(d)); };
+
+  /* ---- Quick Symptom Checker ---- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll("#chips .chip"));
+  var car = document.getElementById("car");
+  var preview = document.getElementById("preview");
+  var send = document.getElementById("send");
+
+  function buildMessage() {
+    var picked = chips.filter(function (c) { return c.getAttribute("aria-pressed") === "true"; })
+                      .map(function (c) { return c.getAttribute("data-symptom"); });
+    var vehicle = car.value.replace(/\s+/g, " ").trim();
+    var lines = ["Hi Auto Doctor, I found you via your website."];
+    lines.push("Issue: " + (picked.length ? picked.join(", ") : "General enquiry"));
+    lines.push("Car: " + (vehicle || "(I'll send my reg)"));
+    lines.push("Could you let me know availability and a rough estimate? Thanks.");
+    return lines.join("\n");
+  }
+  function update() {
+    var msg = buildMessage();
+    preview.textContent = msg;
+    send.href = waLink(msg);
+  }
+  chips.forEach(function (c) {
+    c.addEventListener("click", function () {
+      c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") === "true" ? "false" : "true");
+      update();
+    });
+  });
+  car.addEventListener("input", update);
+  car.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); send.click(); } });
+  update();
+
+  /* ---- FAQ: keep one open at a time ---- */
+  var items = document.querySelectorAll(".faq details");
+  items.forEach(function (d) {
+    d.addEventListener("toggle", function () {
+      if (d.open) items.forEach(function (o) { if (o !== d) o.open = false; });
+    });
+  });
+
+  document.getElementById("yr").textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
